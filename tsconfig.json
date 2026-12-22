@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "lib": ["ES2024", "ESNext.Disposable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "types": ["@cloudflare/workers-types", "node"],
+    "paths": {
+      "pds-upstream/*": ["./node_modules/@atproto/pds/dist/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "cloudflare.config.ts", "scripts/**/*.ts"]
+}

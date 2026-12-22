@@ -1,0 +1,984 @@
+{
+  "app.bsky.actor.getPreferences": {
+    "type": "query",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.actor.getProfile": {
+    "type": "query",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.actor.getProfiles": {
+    "type": "query",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.actor.putPreferences": {
+    "type": "procedure",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.feed.getActorLikes": {
+    "type": "query",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.feed.getAuthorFeed": {
+    "type": "query",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.feed.getFeed": {
+    "type": "query",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.feed.getPostThread": {
+    "type": "query",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.feed.getTimeline": {
+    "type": "query",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.notification.registerPush": {
+    "type": "procedure",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "app.bsky.notification.unregisterPush": {
+    "type": "procedure",
+    "profiles": [
+      "appView",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.deleteAccount": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.disableAccountInvites": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.disableInviteCodes": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.enableAccountInvites": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.getAccountInfo": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.getAccountInfos": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.getInviteCodes": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.getSubjectStatus": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.sendEmail": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.updateAccountEmail": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.updateAccountHandle": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.updateAccountPassword": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.admin.updateSubjectStatus": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.identity.getRecommendedDidCredentials": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.identity.requestPlcOperationSignature": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.identity.resolveHandle": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.identity.signPlcOperation": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.identity.submitPlcOperation": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.identity.updateHandle": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.memberspace.listMembers": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.memberspace.putMembers": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.memberspace.removeMembers": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.moderation.createReport": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.applyWrites": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.createRecord": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.deleteRecord": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.describeRepo": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.getRecord": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.importRepo": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.listMissingBlobs": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.listRecords": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.putRecord": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.repo.uploadBlob": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.activateAccount": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.checkAccountStatus": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.confirmEmail": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.createAccount": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.createAppPassword": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.createInviteCode": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.createInviteCodes": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.createSession": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.deactivateAccount": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.deleteAccount": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.deleteSession": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.describeServer": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.getAccountInviteCodes": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.getServiceAuth": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.getSession": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.listAppPasswords": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.refreshSession": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.requestAccountDelete": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.requestEmailConfirmation": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.requestEmailUpdate": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.requestPasswordReset": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.reserveKemKey": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.reserveSigningKey": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.resetPassword": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.revokeAppPassword": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.server.updateEmail": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.applyWrites": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.authorizeSpaceSync": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.clearRecords": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.createRecord": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.createSpace": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.deleteRecord": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.deleteSpace": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.exportSpaceMeta": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.getBlob": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.getDelegationToken": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.getLatestCommit": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.getRecord": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.getRepo": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.getSpace": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.importRepo": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.importSpaceMeta": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.listBlobs": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.listRecords": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.listRepoOps": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.listSpaces": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.listWriters": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.notifyCredentialsRevoked": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.notifyRepoUpdate": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.putRecord": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.removeWriter": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.space.updateSpace": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.getBlob": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.getBlocks": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.getCheckout": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.getHead": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.getLatestCommit": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.getRecord": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.getRepo": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.getRepoStatus": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.listBlobs": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.listRepos": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.sync.subscribeRepos": {
+    "type": "subscription",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "com.atproto.temp.checkSignupQueue": {
+    "type": "query",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "internal.pds.checkSpacesMigration": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "internal.pds.completeSpacesMigration": {
+    "type": "procedure",
+    "profiles": [
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "internal.pds.prepareSpacesMigration": {
+    "type": "procedure",
+    "profiles": [
+      "entryway",
+      "entryway+appView"
+    ]
+  },
+  "internal.pds.recountSpacesMigration": {
+    "type": "procedure",
+    "profiles": [
+      "base",
+      "appView",
+      "entryway",
+      "entryway+appView"
+    ]
+  }
+}

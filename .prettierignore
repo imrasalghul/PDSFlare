@@ -1,0 +1,10 @@
+.reference/
+.pdsflare/
+.cloudflare/
+.wrangler/
+dist/
+node_modules/
+*.md
+docs/routes.json
+package-lock.json
+test/network/package-lock.json

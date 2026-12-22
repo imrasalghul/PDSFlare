@@ -1,0 +1,17 @@
+{
+  "name": "pdsflare-proxy-integration",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "dependencies": {
+    "@atproto/bsky": "0.6.0",
+    "@atproto/bsync": "0.1.19",
+    "@atproto/dev-env": "0.10.0",
+    "@atproto/ozone": "0.16.18",
+    "@atproto/pds": "0.7.3",
+    "embedded-postgres": "17.12.0-beta.19"
+  }
+}

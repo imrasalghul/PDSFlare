@@ -1,0 +1,592 @@
+{
+  "/@atproto/oauth-provider/~api/account-sessions": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/consent": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/consent-terms": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/deactivate-account": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/delete-account-confirm": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/delete-account-request": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/device-sessions": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/disable-email-otp": [
+    200,
+    401
+  ],
+  "/@atproto/oauth-provider/~api/enable-email-otp": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/oauth-sessions": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/reactivate-account": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/reject": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/reset-password-confirm": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/reset-password-request": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/revoke-account-session": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/revoke-oauth-session": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/sign-in": [
+    200,
+    400
+  ],
+  "/@atproto/oauth-provider/~api/sign-out": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/sign-up": [
+    200,
+    400
+  ],
+  "/@atproto/oauth-provider/~api/update-email-confirm": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/update-email-request": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/update-handle": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/verify-email-confirm": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/verify-email-request": [
+    200
+  ],
+  "/@atproto/oauth-provider/~api/verify-handle-availability": [
+    200
+  ],
+  "/xrpc/app.bsky.actor.getPreferences": [
+    200,
+    401
+  ],
+  "/xrpc/app.bsky.actor.getProfile": [
+    200,
+    400,
+    418,
+    502
+  ],
+  "/xrpc/app.bsky.actor.getProfiles": [
+    200,
+    400
+  ],
+  "/xrpc/app.bsky.actor.putPreferences": [
+    200,
+    400,
+    401,
+    413
+  ],
+  "/xrpc/app.bsky.feed.getActorLikes": [
+    200,
+    400
+  ],
+  "/xrpc/app.bsky.feed.getAuthorFeed": [
+    200,
+    400
+  ],
+  "/xrpc/app.bsky.feed.getFeed": [
+    200,
+    400
+  ],
+  "/xrpc/app.bsky.feed.getPostThread": [
+    200,
+    400
+  ],
+  "/xrpc/app.bsky.feed.getTimeline": [
+    200,
+    401
+  ],
+  "/xrpc/app.bsky.notification.registerPush": [
+    200,
+    401
+  ],
+  "/xrpc/app.bsky.notification.unregisterPush": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.admin.deleteAccount": [
+    200,
+    401,
+    500
+  ],
+  "/xrpc/com.atproto.admin.disableAccountInvites": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.admin.disableInviteCodes": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.admin.enableAccountInvites": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.admin.getAccountInfo": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.admin.getAccountInfos": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.admin.getInviteCodes": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.admin.getSubjectStatus": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.admin.sendEmail": [
+    200,
+    401,
+    500
+  ],
+  "/xrpc/com.atproto.admin.updateAccountEmail": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.admin.updateAccountHandle": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.admin.updateAccountPassword": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.admin.updateSubjectStatus": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.identity.getRecommendedDidCredentials": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.identity.requestPlcOperationSignature": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.identity.resolveHandle": [
+    200,
+    400,
+    429
+  ],
+  "/xrpc/com.atproto.identity.signPlcOperation": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.identity.submitPlcOperation": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.identity.updateHandle": [
+    200,
+    401,
+    413
+  ],
+  "/xrpc/com.atproto.memberspace.listMembers": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.memberspace.putMembers": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.memberspace.removeMembers": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.moderation.createReport": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.repo.applyWrites": [
+    200,
+    400,
+    401,
+    500
+  ],
+  "/xrpc/com.atproto.repo.createRecord": [
+    200,
+    400,
+    401,
+    500
+  ],
+  "/xrpc/com.atproto.repo.deleteRecord": [
+    200,
+    400,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.repo.describeRepo": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.repo.getRecord": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.repo.importRepo": [
+    200,
+    400,
+    401,
+    413,
+    500
+  ],
+  "/xrpc/com.atproto.repo.listMissingBlobs": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.repo.listRecords": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.repo.putRecord": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.repo.uploadBlob": [
+    200,
+    400,
+    401,
+    413
+  ],
+  "/xrpc/com.atproto.server.activateAccount": [
+    200,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.server.checkAccountStatus": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.confirmEmail": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.server.createAccount": [
+    200,
+    400,
+    401,
+    500
+  ],
+  "/xrpc/com.atproto.server.createAppPassword": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.server.createInviteCode": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.createInviteCodes": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.createSession": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.server.deactivateAccount": [
+    200,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.server.deleteAccount": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.server.deleteSession": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.server.describeServer": [
+    200
+  ],
+  "/xrpc/com.atproto.server.getAccountInviteCodes": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.getServiceAuth": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.server.getSession": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.listAppPasswords": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.refreshSession": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.server.requestAccountDelete": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.requestEmailConfirmation": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.requestEmailUpdate": [
+    200,
+    401,
+    429
+  ],
+  "/xrpc/com.atproto.server.requestPasswordReset": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.server.reserveKemKey": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.reserveSigningKey": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.resetPassword": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.server.revokeAppPassword": [
+    200,
+    401
+  ],
+  "/xrpc/com.atproto.server.updateEmail": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.space.applyWrites": [
+    200,
+    400,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.authorizeSpaceSync": [
+    200,
+    400,
+    502
+  ],
+  "/xrpc/com.atproto.space.clearRecords": [
+    200,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.createRecord": [
+    200,
+    400,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.createSpace": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.space.deleteRecord": [
+    200,
+    400,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.deleteSpace": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.space.exportSpaceMeta": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.space.getBlob": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.space.getDelegationToken": [
+    200,
+    400,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.getLatestCommit": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.space.getRecord": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.space.getRepo": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.space.getSpace": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.space.importRepo": [
+    200,
+    400,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.importSpaceMeta": [
+    200,
+    400,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.listBlobs": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.space.listRecords": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.space.listRepoOps": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.space.listSpaces": [
+    200,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.listWriters": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.space.notifyCredentialsRevoked": [
+    200,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.notifyRepoUpdate": [
+    200,
+    400,
+    401,
+    403,
+    502
+  ],
+  "/xrpc/com.atproto.space.putRecord": [
+    200,
+    400,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.space.removeWriter": [
+    200,
+    400,
+    401
+  ],
+  "/xrpc/com.atproto.space.updateSpace": [
+    200,
+    400,
+    401,
+    403
+  ],
+  "/xrpc/com.atproto.sync.getBlob": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.sync.getBlocks": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.sync.getCheckout": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.sync.getHead": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.sync.getLatestCommit": [
+    200,
+    400,
+    500
+  ],
+  "/xrpc/com.atproto.sync.getRecord": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.sync.getRepo": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.sync.getRepoStatus": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.sync.listBlobs": [
+    200,
+    400
+  ],
+  "/xrpc/com.atproto.sync.listRepos": [
+    200
+  ],
+  "/xrpc/com.atproto.sync.subscribeRepos": [
+    101
+  ],
+  "/xrpc/com.atproto.temp.checkSignupQueue": [
+    200,
+    401
+  ],
+  "/xrpc/internal.pds.checkSpacesMigration": [
+    200,
+    401
+  ],
+  "/xrpc/internal.pds.completeSpacesMigration": [
+    200,
+    401
+  ],
+  "/xrpc/internal.pds.prepareSpacesMigration": [
+    200,
+    401
+  ],
+  "/xrpc/internal.pds.recountSpacesMigration": [
+    200,
+    401
+  ]
+}
